@@ -1,4 +1,4 @@
-<img width="1474" height="204" alt="banner" src="https://github.com/user-attachments/assets/fb156d35-f002-4562-b025-4f7172b53cc0" />![Uploading banner.s<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1474 204" width="1474" height="204">
+<img width="1474" height="204" alt="banner" src="https://github.com/user-attachments/assets/fb156d35-f002-4562-b025-4f7172b53cc0" />
 
 
 
